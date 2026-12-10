@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВетКлиника — Запись</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <a class="header__logo logo" href="index.html">
+        <span class="logo__text">ВетКлиника</span>
+      </a>
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="team.html">Врачи</a></li>
+          <li class="nav__item"><a class="nav__link nav__link_active" href="contracts.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Запись на прием</h1>
+      </div>
+    </section>
+
+    <!-- Контакты и Карта -->
+    <section class="contacts-info">
+      <div class="container contacts-info__layout">
+        <div class="contacts-info__text">
+          <h2 class="section-title">Наш адрес</h2>
+          <p>г. Москва, ул. Зоологическая, д. 15</p>
+          <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+          <p>Email: <a href="mailto:info@vetclinic.ru">info@vetclinic.ru</a></p>
+          <p>Режим работы: Круглосуточно (24/7)</p>
+        </div>
+        <div class="contacts-info__map">
+          <!-- Карта (требование лабы) -->
+          <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A4a7d2d4c6f7e8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b&amp;source=constructor" width="100%" height="400" frameborder="0" loading="lazy" title="Карта: ВетКлиника на ул. Зоологическая"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма записи (Обратная связь) -->
+    <section class="form-section">
+      <div class="container">
+        <h2 class="section-title">Оставить заявку</h2>
+        <form class="main-form" action="#" method="post">
+          
+          <div class="form-group">
+            <label for="name">Ваше имя <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон <span class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Услуга <span class="required">*</span></label>
+            <select id="subject" name="subject" required>
+              <option value="">— Выберите услугу —</option>
+              <option value="therapy">Терапия</option>
+              <option value="surgery">Хирургия</option>
+              <option value="grooming">Груминг</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Сообщение (симптомы, пожелания) <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <div class="form-group form-group_checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" name="privacy" required>
+              <span>Согласен на обработку персональных данных <span class="required">*</span></span>
+            </label>
+          </div>
+
+          <button type="submit" class="button button_theme_primary">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Формы Регистрации и Авторизации (требование лабы) -->
+    <section class="auth-section">
+      <div class="container">
+        <h2 class="section-title">Личный кабинет</h2>
+        <div class="auth-grid">
+          
+          <!-- Регистрация -->
+          <div class="auth-card">
+            <h3>Регистрация</h3>
+            <form class="auth-form" action="#" method="post" id="register-form">
+              <div class="form-group">
+                <label for="reg-name">Имя пользователя <span class="required">*</span></label>
+                <input type="text" id="reg-name" name="username" required minlength="3" autocomplete="username">
+              </div>
+              <div class="form-group">
+                <label for="reg-email">Email <span class="required">*</span></label>
+                <input type="email" id="reg-email" name="email" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="reg-pass">Пароль <span class="required">*</span></label>
+                <input type="password" id="reg-pass" name="password" required minlength="8" autocomplete="new-password">
+              </div>
+              <div class="form-group">
+                <label for="reg-pass-confirm">Подтвердите пароль <span class="required">*</span></label>
+                <input type="password" id="reg-pass-confirm" name="password_confirm" required autocomplete="new-password">
+              </div>
+              <div class="form-group form-group_checkbox">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="terms" required>
+                  <span>Согласен с условиями <span class="required">*</span></span>
+                </label>
+              </div>
+              <button type="submit" class="button button_theme_primary">Зарегистрироваться</button>
+            </form>
+          </div>
+
+          <!-- Авторизация -->
+          <div class="auth-card">
+            <h3>Вход</h3>
+            <form class="auth-form" action="#" method="post">
+              <div class="form-group">
+                <label for="login-email">Email <span class="required">*</span></label>
+                <input type="email" id="login-email" name="email" required autocomplete="username">
+              </div>
+              <div class="form-group">
+                <label for="login-pass">Пароль <span class="required">*</span></label>
+                <input type="password" id="login-pass" name="password" required autocomplete="current-password">
+              </div>
+              <div class="form-group form-group_checkbox">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="remember">
+                  <span>Запомнить меня</span>
+                </label>
+              </div>
+              <button type="submit" class="button button_theme_primary">Войти</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 ВетКлиника. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/burger.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

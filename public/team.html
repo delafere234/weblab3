@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВетКлиника — Врачи</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <a class="header__logo logo" href="index.html">
+        <span class="logo__text">ВетКлиника</span>
+      </a>
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link nav__link_active" href="team.html">Врачи</a></li>
+          <li class="nav__item"><a class="nav__link" href="contracts.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Наши специалисты</h1>
+      </div>
+    </section>
+
+    <section class="team">
+      <div class="container">
+        <div class="team__grid">
+          
+          <article class="doctor-card">
+            <img class="doctor-card__image" src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Силуэт врача-терапевта Анны Ивановой">
+            <div class="doctor-card__info">
+              <h3 class="doctor-card__name">Анна Иванова</h3>
+              <p class="doctor-card__role">Врач-терапевт</p>
+              <p class="doctor-card__desc">Опыт работы 12 лет. Специализируется на лечении кошек.</p>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <img class="doctor-card__image" src="https://cdn-icons-png.flaticon.com/512/4140/4140051.png" alt="Силуэт ветеринарного хирурга Дмитрия Петрова">
+            <div class="doctor-card__info">
+              <h3 class="doctor-card__name">Дмитрий Петров</h3>
+              <p class="doctor-card__role">Ветеринарный хирург</p>
+              <p class="doctor-card__desc">Опыт работы 15 лет. Проводит сложные операции любой сложности.</p>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <img class="doctor-card__image" src="https://cdn-icons-png.flaticon.com/512/4140/4140047.png" alt="Силуэт стоматолога Елены Смирновой">
+            <div class="doctor-card__info">
+              <h3 class="doctor-card__name">Елена Смирнова</h3>
+              <p class="doctor-card__role">Стоматолог</p>
+              <p class="doctor-card__desc">Опыт работы 8 лет. Лечение зубов и профилактика.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 ВетКлиника. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/burger.js"></script>
+</body>
+</html>

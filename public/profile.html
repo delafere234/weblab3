@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВетКлиника — Личный кабинет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <a class="header__logo logo" href="index.html">
+        <span class="logo__text">ВетКлиника</span>
+      </a>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="team.html">Врачи</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Личный кабинет</h1>
+      </div>
+    </section>
+
+    <section class="profile-section" style="padding: 40px 0;">
+      <div class="container">
+        <div class="auth-card" style="max-width: 600px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+          
+          <h2 id="user-greeting" style="margin-bottom: 20px;">Загрузка данных...</h2>
+          
+          <div id="user-info" style="display: none;">
+            <p style="margin-bottom: 10px;"><strong>Email:</strong> <span id="user-email"></span></p>
+            <p style="margin-bottom: 20px;"><strong>Роль:</strong> <span id="user-role"></span></p>
+            
+            <button id="logout-btn" class="button button_theme_primary" style="background-color: #ef4444;">Выйти из аккаунта</button>
+          </div>
+
+          <div id="auth-error" style="display: none; color: red; margin-bottom: 20px;">
+            Вы не авторизованы. Пожалуйста, <a href="contacts.html" style="text-decoration: underline;">войдите</a>.
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ВетКлиника. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>

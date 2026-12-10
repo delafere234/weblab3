@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВетКлиника — Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <a class="header__logo logo" href="index.html">
+        <span class="logo__text">ВетКлиника</span>
+      </a>
+
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link_active" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="team.html">Врачи</a></li>
+          <li class="nav__item"><a class="nav__link" href="contracts.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__title">Забота о здоровье ваших питомцев</h1>
+        <p class="hero__subtitle">Современная ветеринарная клиника с опытными врачами и новейшим оборудованием.</p>
+        <a class="button button_theme_primary" href="contracts.html">Записаться на прием</a>
+      </div>
+    </section>
+
+    <section class="slider">
+      <div class="container">
+        <div class="slider__container">
+          <div class="slider__slide" style="background: #e0e7ff; padding: 40px; text-align: center; border-radius: 10px;">
+            <h2>Скидка 20% на первую вакцинацию</h2>
+            <p>Действует до конца месяца!</p>
+          </div>
+          <div class="slider__slide" style="background: #dcfce7; padding: 40px; text-align: center; border-radius: 10px; display: none;">
+            <h2>Новое оборудование для УЗИ</h2>
+            <p>Точная диагностика без боли.</p>
+          </div>
+          <div class="slider__slide" style="background: #fef3c7; padding: 40px; text-align: center; border-radius: 10px; display: none;">
+            <h2>Круглосуточная помощь</h2>
+            <p>Работаем даже в праздники.</p>
+          </div>
+
+          <div class="slider__controls" style="text-align: center; margin-top: 20px;">
+            <button type="button" id="prev-slide" class="button button_theme_secondary" style="margin-right: 10px; background-color: #e5e7eb; color: #1f2937;">Назад</button>
+            <button type="button" id="next-slide" class="button button_theme_primary">Вперед</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <ul class="features__list">
+          <li class="features__item">
+            <h3 class="features__title">Опытные врачи</h3>
+            <p class="features__text">Специалисты с опытом работы более 10 лет.</p>
+          </li>
+          <li class="features__item">
+            <h3 class="features__title">Современное оборудование</h3>
+            <p class="features__text">Точная диагностика и безопасное лечение.</p>
+          </li>
+          <li class="features__item">
+            <h3 class="features__title">Круглосуточно</h3>
+            <p class="features__text">Работаем 24/7, включая праздники.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ВетКлиника. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/burger.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

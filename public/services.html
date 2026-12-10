@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВетКлиника — Услуги</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <a class="header__logo logo" href="index.html">
+        <span class="logo__text">ВетКлиника</span>
+      </a>
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link nav__link_active" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="team.html">Врачи</a></li>
+          <li class="nav__item"><a class="nav__link" href="contracts.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Наши услуги</h1>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="container">
+        
+        <div class="search-wrapper" style="margin: 30px 0; text-align: center;">
+          <input type="text" id="search-input" placeholder="Поиск услуги (например, УЗИ)..." style="padding: 12px; width: 100%; max-width: 400px; border: 1px solid #ccc; border-radius: 8px;">
+          <button type="button" id="search-btn" class="button button_theme_primary" style="margin-top: 10px;">Найти</button>
+        </div>
+        <div id="search-results" style="display: none; margin-bottom: 40px;">
+          <h2 class="section-title">Результаты поиска:</h2>
+          <div class="services__grid" id="search-grid"></div>
+        </div>
+        <!-- Категория 1 -->
+        <section class="category">
+          <h2 class="category__title">Терапия</h2>
+          <div class="services__grid">
+            <article class="product-card">
+              <h3 class="product-card__title">Осмотр и консультация</h3>
+              <p class="product-card__text">Первичный прием, сбор анамнеза, назначение лечения.</p>
+              <p class="product-card__price">1 500 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">Вакцинация</h3>
+              <p class="product-card__text">Комплексные прививки для собак и кошек.</p>
+              <p class="product-card__price">2 000 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">УЗИ диагностика</h3>
+              <p class="product-card__text">Исследование внутренних органов.</p>
+              <p class="product-card__price">2 500 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Категория 2 -->
+        <section class="category">
+          <h2 class="category__title">Хирургия</h2>
+          <div class="services__grid">
+            <article class="product-card">
+              <h3 class="product-card__title">Стерилизация</h3>
+              <p class="product-card__text">Плановая операция для кошек и собак.</p>
+              <p class="product-card__price">5 000 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">Кастрация</h3>
+              <p class="product-card__text">Плановая операция для самцов.</p>
+              <p class="product-card__price">4 000 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">Стоматология</h3>
+              <p class="product-card__text">Чистка зубов и удаление камня.</p>
+              <p class="product-card__price">3 000 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Категория 3 -->
+        <section class="category">
+          <h2 class="category__title">Груминг и уход</h2>
+          <div class="services__grid">
+            <article class="product-card">
+              <h3 class="product-card__title">Стрижка</h3>
+              <p class="product-card__text">Гигиеническая и модельная стрижка.</p>
+              <p class="product-card__price">2 500 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">Купание</h3>
+              <p class="product-card__text">Мытье с лечебными шампунями.</p>
+              <p class="product-card__price">1 000 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+            <article class="product-card">
+              <h3 class="product-card__title">Чистка ушей</h3>
+              <p class="product-card__text">Профилактический уход за ушами.</p>
+              <p class="product-card__price">500 ₽</p>
+              <a class="product-card__button button button_theme_primary" href="contracts.html">Записаться</a>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- Таблица (требование лабы) -->
+    <section class="price-table-section">
+      <div class="container">
+        <h2 class="section-title">Прайс-лист на популярные процедуры</h2>
+        <div class="table-wrapper">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">Услуга</th>
+                <th scope="col">Для кошек</th>
+                <th scope="col">Для собак</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Первичный осмотр</th>
+                <td>1 000 ₽</td>
+                <td>1 500 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Вакцинация</th>
+                <td>1 500 ₽</td>
+                <td>2 000 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">УЗИ брюшной полости</th>
+                <td>2 000 ₽</td>
+                <td>2 500 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Стрижка когтей</th>
+                <td>300 ₽</td>
+                <td>400 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Список (требование лабы) -->
+    <section class="how-to">
+      <div class="container">
+        <h2 class="section-title">Как записаться на прием</h2>
+        <ol class="how-to__list">
+          <li class="how-to__item">Выберите нужную услугу в каталоге.</li>
+          <li class="how-to__item">Перейдите на страницу «Запись» или позвоните нам.</li>
+          <li class="how-to__item">Укажите данные питомца и желаемое время.</li>
+          <li class="how-to__item">Дождитесь подтверждения от администратора.</li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 ВетКлиника. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/burger.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
